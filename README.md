@@ -22,6 +22,15 @@
 <!-- goforj:release-badges:end -->
 </p>
 
+<!-- goforj:navigation:start -->
+<p align="center">
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#api-principles">Behavior</a> ·
+  <a href="#performance">Performance</a> ·
+  <a href="#api-index">API</a>
+</p>
+<!-- goforj:navigation:end -->
+
 `str` wraps a Go string so cleanup and transformation steps can be chained from left to right. Standard-named operations follow Go's `strings` contracts, including byte indexes, empty searches, and iterators. Application helpers such as `Slice`, `Take`, and padding remain rune-based.
 
 ## Installation
