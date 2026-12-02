@@ -52,9 +52,12 @@ import (
 	"github.com/goforj/str/v3"
 )
 
+// main formats a label for display.
 func main() {
+	// Turn a machine-readable label into a user-facing title.
 	result := str.Of("  welcome_to_go  ").TrimSpace().Headline().String()
-	fmt.Println(result) // Welcome to Go
+	fmt.Println(result)
+	// Output: Welcome to Go
 }
 ```
 
