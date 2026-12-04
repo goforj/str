@@ -138,7 +138,7 @@ func exportFilename(reportTitle string) string {
 		String()
 }
 
-filename := exportFilename("Q3 Sales & Returns - North America")
+var filename = exportFilename("Q3 Sales & Returns - North America")
 // report-q3-sales-and-returns-north-america.csv
 ```
 
