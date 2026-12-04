@@ -57,7 +57,7 @@ func main() {
 	// Turn a machine-readable label into a user-facing title.
 	result := str.Of("  welcome_to_go  ").TrimSpace().Headline().String()
 	fmt.Println(result)
-	// Output: Welcome to Go
+	// Welcome to Go
 }
 ```
 
