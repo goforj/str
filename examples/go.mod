@@ -1,7 +1,7 @@
-module github.com/goforj/str/examples
+module goforj.dev/str/examples
 
 go 1.24.0
 
-require github.com/goforj/str/v3 v3.0.0
+require goforj.dev/str/v3 v3.1.0
 
-replace github.com/goforj/str/v3 => ./..
+replace goforj.dev/str/v3 => ./..

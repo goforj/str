@@ -3,7 +3,7 @@
 
 goos: linux
 goarch: arm64
-pkg: github.com/goforj/str/v3
+pkg: goforj.dev/str/v3
 BenchmarkTrimComparison/StandardLibrary         	183278967	         3.270 ns/op	       0 B/op	       0 allocs/op
 BenchmarkTrimComparison/StandardLibrary         	186526142	         3.198 ns/op	       0 B/op	       0 allocs/op
 BenchmarkTrimComparison/StandardLibrary         	184103691	         3.239 ns/op	       0 B/op	       0 allocs/op
@@ -105,4 +105,4 @@ BenchmarkReplaceAllPipeline/Fluent                        	 4213185	       135.2
 BenchmarkReplaceAllPipeline/Fluent                        	 4605655	       138.3 ns/op	      96 B/op	       3 allocs/op
 BenchmarkReplaceAllPipeline/Fluent                        	 4667157	       133.2 ns/op	      96 B/op	       3 allocs/op
 PASS
-ok  	github.com/goforj/str/v3	60.527s
+ok  	goforj.dev/str/v3	60.527s

@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-    <a href="https://pkg.go.dev/github.com/goforj/str/v3"><img src="https://pkg.go.dev/badge/github.com/goforj/str/v3.svg" alt="Go Reference"></a>
+    <a href="https://pkg.go.dev/goforj.dev/str/v3"><img src="https://pkg.go.dev/badge/goforj.dev/str/v3.svg" alt="Go Reference"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
     <a href="https://github.com/goforj/str/actions"><img src="https://github.com/goforj/str/actions/workflows/test.yml/badge.svg" alt="Go Test"></a>
     <a href="https://go.dev"><img src="https://img.shields.io/badge/go-1.24%2B-blue?logo=go" alt="Go 1.24 or newer"></a>
@@ -38,7 +38,7 @@
 Requires Go 1.24 or newer. Version 3 changes existing signatures and behavior; see the [v2 to v3 migration guide](./MIGRATING.md).
 
 ```sh
-go get github.com/goforj/str/v3
+go get goforj.dev/str/v3
 ```
 
 ## Quick start
@@ -49,7 +49,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/goforj/str/v3"
+	"goforj.dev/str/v3"
 )
 
 // main formats a label for display.
@@ -169,7 +169,7 @@ The [benchmark source](string_benchmark_test.go) and [committed raw output](docs
 
 ## API index
 
-The full API and these examples are also available on [pkg.go.dev](https://pkg.go.dev/github.com/goforj/str/v3).
+The full API and these examples are also available on [pkg.go.dev](https://pkg.go.dev/goforj.dev/str/v3).
 
 | Group | API |
 | --- | --- |
@@ -1681,7 +1681,7 @@ println(v)
 
 ## Documentation
 
-- [API documentation and examples](https://pkg.go.dev/github.com/goforj/str/v3)
+- [API documentation and examples](https://pkg.go.dev/goforj.dev/str/v3)
 - [v2 to v3 migration guide](./MIGRATING.md)
 - [Standard API contract](./docs/standard-api.md)
 - [Historical v1 to v2 migration guide](./docs/migrating-v2.md)

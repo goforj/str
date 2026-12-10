@@ -6,7 +6,7 @@ import (
 	"slices"
 	"unicode"
 
-	"github.com/goforj/str/v3"
+	"goforj.dev/str/v3"
 )
 
 // main keeps this generated example directly runnable with go run.
