@@ -206,7 +206,7 @@ func benchmarkFixture() []byte {
 	var output strings.Builder
 	fmt.Fprintf(&output, "%s%s\n", benchmarkVersionPrefix, "go version go1.24.5 linux/arm64")
 	fmt.Fprintf(&output, "%s%s\n\n", benchmarkCommandPrefix, benchmarkCommandDisplay())
-	output.WriteString("goos: linux\ngoarch: arm64\npkg: github.com/goforj/str/v3\ncpu: fixture\n")
+	output.WriteString("goos: linux\ngoarch: arm64\npkg: goforj.dev/str/v3\ncpu: fixture\n")
 
 	timingOrder := []int{10, 1, 8, 3, 6, 2, 9, 4, 7, 5}
 	for workloadIndex, definition := range benchmarkDefinitions {
@@ -227,7 +227,7 @@ func benchmarkFixture() []byte {
 			}
 		}
 	}
-	output.WriteString("PASS\nok\tgithub.com/goforj/str/v3\t1.000s\n")
+	output.WriteString("PASS\nok\tgoforj.dev/str/v3\t1.000s\n")
 
 	return []byte(output.String())
 }

@@ -1,3 +1,3 @@
-module github.com/goforj/str/docs
+module goforj.dev/str/docs
 
 go 1.24.0

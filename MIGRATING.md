@@ -3,7 +3,7 @@
 Version 3 aligns standard-named operations with Go's `strings` package. It changes both signatures and runtime behavior, so updating the import path alone is not sufficient. The minimum remains Go 1.24, and the library remains dependency-free.
 
 ```go
-import "github.com/goforj/str/v3"
+import "goforj.dev/str/v3"
 ```
 
 Update your module requirement to the v3 release when available. The repository's `docs` and `examples` modules are development tooling, not additional runtime modules to import or release. Their local replacement intentionally exercises the unpublished library during development.

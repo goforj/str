@@ -5,7 +5,7 @@ This guide describes the historical v2 contract. Continue with the [v2 to v3 gui
 Version 2 removes aliases, makes defaults explicit, and adopts Go standard-library vocabulary where a familiar name exists. Update the module path first:
 
 ```go
-import "github.com/goforj/str/v2"
+import "goforj.dev/str/v2"
 ```
 
 ## Canonical replacements
