@@ -6,8 +6,8 @@ import (
 )
 
 // Slug returns a lowercase Unicode slug separated by hyphens.
-// Unicode letters and digits are preserved, while every other run is collapsed
-// to one hyphen.
+// Unicode letters and digits are preserved along with their combining marks,
+// while every other run is collapsed to one hyphen.
 // Similar: Kebab.
 // @group Slug
 //
@@ -27,6 +27,12 @@ func (s String) Slug() String {
 			}
 			b.WriteRune(unicode.ToLower(r))
 			pendingHyphen = false
+			continue
+		}
+		if unicode.IsMark(r) && b.Len() > 0 && !pendingHyphen {
+			// A mark belongs to the letter before it, as in many Indic and
+			// Thai syllables and in decomposed accents.
+			b.WriteRune(r)
 			continue
 		}
 		if b.Len() > 0 {
