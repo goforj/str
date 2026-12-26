@@ -10,6 +10,9 @@ package str
 //	// #string Perfectly\u0020...
 func (s String) Limit(length int, suffix string) String {
 	if length <= 0 {
+		if s.s == "" {
+			return s
+		}
 		if suffix != "" {
 			return String{s: suffix}
 		}

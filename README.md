@@ -17,7 +17,7 @@
 <!-- goforj:release-badges:end -->
     <a href="https://codecov.io/gh/goforj/str"><img src="https://codecov.io/github/goforj/str/graph/badge.svg?token=9KT46ZORP3" alt="Coverage"></a>
 <!-- test-count:embed:start -->
-    <img src="https://img.shields.io/badge/tests-429-brightgreen" alt="Tests">
+    <img src="https://img.shields.io/badge/tests-430-brightgreen" alt="Tests">
 <!-- test-count:embed:end -->
 
 </p>
