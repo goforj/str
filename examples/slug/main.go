@@ -6,8 +6,8 @@ import "goforj.dev/str/v3"
 // main keeps this generated example directly runnable with go run.
 func main() {
 	// Slug returns a lowercase Unicode slug separated by hyphens.
-	// Unicode letters and digits are preserved, while every other run is collapsed
-	// to one hyphen.
+	// Unicode letters and digits are preserved along with their combining marks,
+	// while every other run is collapsed to one hyphen.
 	// Similar: Kebab.
 
 	// Example: build slug
