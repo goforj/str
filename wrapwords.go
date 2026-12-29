@@ -72,7 +72,7 @@ func widthAfterWhitespace(lineWidth int, whitespace []rune) (int, bool) {
 	breaksLine := false
 	for _, r := range whitespace {
 		switch r {
-		case '\n', '\r', '\u2028', '\u2029':
+		case '\n', '\r', '\u0085', '\u2028', '\u2029':
 			lineWidth = 0
 			breaksLine = true
 		default:
