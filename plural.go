@@ -73,6 +73,7 @@ var irregularPlurals = map[string]string{
 	"appendix":    "appendices",
 	"axis":        "axes",
 	"basis":       "bases",
+	"cache":       "caches",
 	"cactus":      "cacti",
 	"child":       "children",
 	"crisis":      "crises",
