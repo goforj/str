@@ -99,4 +99,10 @@ func TestWordsSuite(t *testing.T) {
 	if got := Of("foo\nbar").WrapWords(8, "|").String(); got != "foo\nbar" {
 		t.Fatalf("WrapWords existing line break = %q", got)
 	}
+	for _, sep := range []string{"\n", "\r", "\r\n", "\u0085", "\u2028", "\u2029"} {
+		in := "foo" + sep + "a b c"
+		if got := Of(in).WrapWords(3, "|").String(); got != "foo"+sep+"a b|c" {
+			t.Errorf("WrapWords with %q = %q", sep, got)
+		}
+	}
 }
