@@ -7,6 +7,7 @@ func TestPlural(t *testing.T) {
 	t.Parallel()
 
 	cases := map[string]string{
+		"cache":          "caches",
 		"status":         "statuses",
 		"statuses":       "statuses",
 		"user":           "users",
@@ -104,6 +105,9 @@ func TestSingular(t *testing.T) {
 	t.Parallel()
 
 	cases := map[string]string{
+		"caches":        "cache",
+		"userCaches":    "userCache",
+		"API_CACHES":    "API_CACHE",
 		"status":        "status",
 		"statuses":      "status",
 		"user":          "user",
